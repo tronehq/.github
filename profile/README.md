@@ -21,7 +21,7 @@ Mock interviews with an AI interviewer that asks follow-up questions, plus resum
 
 ## Trone Studio: design
 
-See [our work](https://trone.studio/work/).
+See [our work](https://trone.studio/work/) or follow us on [Instagram](https://www.instagram.com/trone.studio/).
 
 | Service | What we do |
 | --- | --- |
