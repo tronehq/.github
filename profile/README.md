@@ -37,7 +37,7 @@ An invite-only accountability app. Members log at least three workouts a week, b
 
 ## Trone Studio: design
 
-<a href="https://trone.studio"><img src="https://raw.githubusercontent.com/tronehq/.github/main/profile/assets/trone-studio.webp" alt="The Trone Studio logo" width="640"></a>
+<a href="https://trone.studio"><img src="https://raw.githubusercontent.com/tronehq/.github/main/profile/assets/trone-studio.webp" alt="Trone Studio: Brand, web, film and social for brands that lead." width="640"></a>
 
 See [our work](https://trone.studio/work/) or follow us on [Instagram](https://www.instagram.com/trone.studio/).
 
