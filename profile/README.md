@@ -6,7 +6,7 @@
 
 TRONE is based in Bengaluru, India, and has two sides:
 
-- **Trone** builds technology products: Croot and MentiBuddy.
+- **Trone** builds technology products: Croot, MentiBuddy and Trone Forge.
 - **[Trone Studio](https://trone.studio)** does design, brand, web and film work for clients, and is home to BuildClad.
 
 ## Trone: technology
@@ -27,7 +27,17 @@ Croot's AI agents plan the role, read every application, run the first interview
 
 Mock interviews with an AI interviewer that asks follow-up questions, plus resume scoring, aptitude practice and a readiness score. For students, professionals and colleges.
 
+### [Trone Forge](https://forge.trone.in)
+
+<a href="https://forge.trone.in"><img src="https://raw.githubusercontent.com/tronehq/.github/main/profile/assets/forge.webp" alt="Trone Forge: Make missing impossible." width="640"></a>
+
+**Make missing impossible.**
+
+An invite-only accountability app. Members log at least three workouts a week, build streaks and react to each other's check-ins.
+
 ## Trone Studio: design
+
+<a href="https://trone.studio"><img src="https://raw.githubusercontent.com/tronehq/.github/main/profile/assets/trone-studio.webp" alt="The Trone Studio logo" width="640"></a>
 
 See [our work](https://trone.studio/work/) or follow us on [Instagram](https://www.instagram.com/trone.studio/).
 
