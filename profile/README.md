@@ -6,7 +6,7 @@
 
 TRONE is based in Bengaluru, India, and has two sides:
 
-- **Trone** builds technology products: Croot, MentiBuddy and Trone Forge.
+- **Trone** builds technology products: Croot, MentiBuddy, ShieldLM and Trone Forge.
 - **[Trone Studio](https://trone.studio)** does design, brand, web and film work for clients, and is home to BuildClad.
 
 ## Trone: technology
@@ -26,6 +26,14 @@ Croot's AI agents plan the role, read every application, run the first interview
 **Interview prep that practices back.**
 
 Mock interviews with an AI interviewer that asks follow-up questions, plus resume scoring, aptitude practice and a readiness score. For students, professionals and colleges.
+
+### ShieldLM
+
+<img src="https://raw.githubusercontent.com/tronehq/.github/main/profile/assets/shieldlm.webp" alt="ShieldLM console on sample data: detections by type, prompt-injection attempts and blocked requests" width="640">
+
+**A security gateway for AI traffic.**
+
+Works with the OpenAI and Anthropic APIs, so an app only changes its base URL. It catches personal data, secrets and prompt injection, then redacts, blocks or routes each request by your policy. Shown with sample data.
 
 ### [Trone Forge](https://forge.trone.in)
 
